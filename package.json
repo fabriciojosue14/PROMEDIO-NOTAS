@@ -1,0 +1,14 @@
+{
+  "name": "promedio-electron",
+  "version": "1.0.0",
+  "description": "Aplicación para calcular promedio de notas",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Fabricio",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^30.0.0"
+  }
+}

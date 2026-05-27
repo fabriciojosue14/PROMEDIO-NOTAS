@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Promedio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1> Calculadora de Promedio</h1>
+
+        <div class="input-group">
+            <label>Nota 1</label>
+            <input type="number" id="nota1" placeholder="Ingrese la nota 1">
+        </div>
+
+        <div class="input-group">
+            <label>Nota 2</label>
+            <input type="number" id="nota2" placeholder="Ingrese la nota 2">
+        </div>
+
+        <div class="input-group">
+            <label>Nota 3</label>
+            <input type="number" id="nota3" placeholder="Ingrese la nota 3">
+        </div>
+
+        <button id="btnCalcular">
+            Calcular Promedio
+        </button>
+
+        <div id="resultado" class="resultado oculto">
+            <h2>Resultado Final</h2>
+
+            <p id="promedioTexto"></p>
+
+            <p id="estadoTexto"></p>
+        </div>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+</html>
